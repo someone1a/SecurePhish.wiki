@@ -1,6 +1,4 @@
 
-
-````markdown
 # 🛠 Instalación de SecurePhish
 
 Sigue estos pasos para instalar y ejecutar **SecurePhish** en tu máquina local.
